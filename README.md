@@ -1,6 +1,6 @@
 ﻿# 드래곤의 숲 · Dragon Forest
 
-별도 빌드 없이 배포하는 한·영 정적 사이트입니다. 한국어가 기본이며 영어는 `en/`에 있습니다. 스크린샷은 한국어판으로 두 언어 모두 동일합니다. 앱 프로젝트의 marketing/website 사진 13장에 해당하는 marketing/website-webp 파일, 원본 게임 아트와 타이틀 곡을 사용합니다.
+별도 빌드 없이 배포하는 한·영 정적 사이트입니다. 한국어가 기본이며 영어는 `en/`에 있습니다. 한국어와 영어 페이지는 각각 앱 프로젝트의 marketing/website와 marketing/website-en 사진 13장에 해당하는 WebP 파일을 사용합니다. 한국어 사진은 assets/, 영어 사진은 assets/en/에 있습니다.
 
 ## GitHub Pages 배포
 
