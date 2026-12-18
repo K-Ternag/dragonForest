@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | 개발자 웹사이트 | BASE | BASEen/ |
 | 개인정보처리방침 | BASEprivacy.html | BASEen/privacy.html |
+| 이용약관 | BASEterms.html | BASEen/terms.html |
 | 지원 | BASEsupport.html | BASEen/support.html |
 | 데이터 삭제 안내 | BASEdelete.html | BASEen/delete.html |
 | 연락처 | greatryuhg@gmail.com | greatryuhg@gmail.com |
