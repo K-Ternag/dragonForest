@@ -14,7 +14,7 @@
 | 개인정보처리방침 | https://k-ternag.github.io/dragonForest/privacy.html | https://k-ternag.github.io/dragonForest/en/privacy.html |
 | 이용약관 | https://k-ternag.github.io/dragonForest/terms.html | https://k-ternag.github.io/dragonForest/en/terms.html |
 | 지원 | https://k-ternag.github.io/dragonForest/support.html | https://k-ternag.github.io/dragonForest/en/support.html |
-| 계정 삭제 요청 | https://k-ternag.github.io/dragonForest/delete.html | https://k-ternag.github.io/dragonForest/en/delete.html |
+| 계정 삭제 요청 | https://k-ternag.github.io/dragonForest/delete-account.html | https://k-ternag.github.io/dragonForest/en/delete-account.html |
 | 연락처 | greatryuhg@gmail.com | greatryuhg@gmail.com |
 
 ## 공개 전 점검
