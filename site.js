@@ -1,13 +1,5 @@
 ﻿"use strict";
 
-// Set to true once the public Play listing is live.
-const playListingIsLive = false;
-if (playListingIsLive) {
-  for (const link of document.querySelectorAll(".store-link")) {
-    link.href = "https://play.google.com/store/apps/details?id=com.dragonia.forest";
-    link.hidden = false;
-  }
-}
 const languageLink = document.querySelector(".lang");
 if (languageLink && location.hash) languageLink.hash = location.hash;
 window.addEventListener("hashchange", () => { languageLink.hash = location.hash; });
