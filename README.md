@@ -24,4 +24,4 @@
 - 배포용 앱의 광고 사용, 광고 ID, 데이터 보안, 대상 연령과 콘텐츠 등급을 Play Console에서 확인합니다. [Google Mobile Ads SDK 공개 항목](https://developers.google.com/admob/android/privacy/play-data-disclosure)에 따라 대략적 위치, 앱 상호작용, 진단 정보, 기기 식별자의 수집과 공유를 실제 설정과 대조합니다. 출시 지역에 따라 광고 동의 흐름도 점검합니다.
 - AdMob을 사용하는 경우 [공식 절차](https://support.google.com/admob/answer/9363762?hl=ko)에 따라 AdMob의 맞춤 판매자 행을 app-ads.txt에 넣습니다. 현재는 주석만 있습니다. 개발자 웹사이트가 프로젝트 경로여도 이 파일은 도메인 루트인 `https://계정명.github.io/app-ads.txt`에서 열려야 합니다. 기존 루트 파일이 있으면 판매자 행만 추가합니다.
 - 스토어가 공개되면 [패키지 주소](https://play.google.com/store/apps/details?id=com.dragonia.forest)를 확인하고 site.js의 playListingIsLive를 true로 바꿉니다. 두 언어의 설치 링크가 표시됩니다.
-- 공유 카드가 필요하면 배포 도메인이 정해진 후 각 HTML의 og:image를 assets/share.png의 전체 HTTPS 주소로 변경합니다.
+- 한·영 SNS 공유 이미지는 각각 `assets/share-ko.jpg`, `assets/share-en.jpg`입니다. 배포 도메인이나 저장소 경로가 바뀌면 모든 HTML의 `og:image`, `twitter:image` 절대 주소를 함께 변경합니다.
